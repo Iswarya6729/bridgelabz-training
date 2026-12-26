@@ -4,9 +4,9 @@ Daily practice and assignments from the Capgemini ExcellerEdge training.
 
 ## Branches
 
-- `main`: overview and daily log
-- `dev`: empty Maven project skeleton
-- `feature/core-programming`: solutions in topic-wise folders
+- `main`: Repository overview and daily progress log.
+- `dev`: Empty Maven project skeleton.
+- `feature/core-programming`: Java practice programs organized into topic-wise and level-wise folders.
 
 ## Technologies
 
@@ -15,21 +15,29 @@ Daily practice and assignments from the Capgemini ExcellerEdge training.
 - Git and GitHub
 - Visual Studio Code
 
-## Daily log
+## Topics Completed
 
-| Date | Branch | Work done | Issues faced |
+| Topic | Level 1 | Level 2 | Level 3 | Total Programs |
+| --- | ---: | ---: | ---: | ---: |
+| Programming Elements | 16 | 12 | - | 28 |
+| Control Flow | 18 | 14 | 11 | 43 |
+| Arrays | 12 | 10 | - | 22 |
+| Methods | 13 | 12 | 13 | 38 |
+| **Total** | **59** | **48** | **24** | **131** |
+
+Program counts include shared sample programs where applicable.
+
+## Daily Log
+
+| Date | Branch | Work Done | Issues Faced |
 | --- | --- | --- | --- |
-| 22-12-2026 | feature/programming-element | Completed 16 Level 1 and 12 Level 2 programs. Compiled with Maven and passed 28 sample output tests. | Maven installation and terminal setup issues resolved. |
-| 24-12-2026 | feature/control-flow | Completed 18 Level 1, 14 Level 2 and 11 Level 3 programs. Compiled 43 Java programs with Maven and passed 119 output checks. | Maven target folder issue resolved. |
+| 22-12-2026 | feature/core-programming | Practiced Java programming elements, variables, data types, arithmetic operators, type conversion and user input. Completed 28 programs and passed 28 sample output tests. | Maven installation and terminal setup issues resolved. |
+| 24-12-2026 | feature/core-programming | Practiced conditional statements, logical operators, loops, break, continue and switch statements. Completed 43 programs and passed 119 output checks. | Maven target folder issue resolved. |
+| 25-12-2026 | feature/core-programming | Practiced one-dimensional and two-dimensional arrays, array traversal, dynamic resizing, matrix operations and input validation. Completed 22 programs and passed 85 test cases. | No major issues. |
+| 26-12-2026 | feature/core-programming | Practiced user-defined methods, parameters, return values, static methods, recursion, standard library methods and the Math class. Completed 38 programs and passed 179 test cases. Reorganized existing programs into level-wise folders and successfully compiled all 131 Java programs using Maven. | Repository restructuring completed. Intermittent SSH authentication issue encountered. |
 
-### 25-12-2026 - Java Arrays
+## Repository Structure Update
 
-- Practiced one-dimensional and two-dimensional arrays.
-- Learned array creation, initialization, traversal and modification.
-- Practiced dynamic array resizing and matrix operations.
-- Implemented input validation and error handling.
-- Completed Level 1 and Level 2 lab practices.
-- Successfully compiled 22 Java programs using Maven.
-- Verified all 85 test cases successfully.
+On 26-12-2026, the previously separate topic branches were consolidated into the `feature/core-programming` branch. Programs are now organized into individual topic folders and level-wise subfolders.
 
-Branch: feature/arrays
+All 131 Java programs have been successfully compiled using Maven.
