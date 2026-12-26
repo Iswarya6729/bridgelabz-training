@@ -4,10 +4,9 @@ Daily practice and assignments from the Capgemini ExcellerEdge training.
 
 ## Branches
 
-- `main`: Repository overview and daily training log
-- `dev`: Empty Maven project skeleton
-- `feature/programming-element`: Java Programming Elements Level 1 and Level 2 solutions
-- `feature/control-flow`: Java Control Flow Level 1, Level 2 and Level 3 solutions
+- `main`: overview and daily log
+- `dev`: empty Maven project skeleton
+- `feature/core-programming`: solutions in topic-wise folders
 
 ## Technologies
 
