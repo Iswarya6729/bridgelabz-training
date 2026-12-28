@@ -41,3 +41,18 @@ Program counts include shared sample programs where applicable.
 On 26-12-2026, the previously separate topic branches were consolidated into the `feature/core-programming` branch. Programs are now organized into individual topic folders and level-wise subfolders.
 
 All 131 Java programs have been successfully compiled using Maven.
+
+### 29-12-2026 - Java Strings
+
+- Practiced string creation, manipulation and escape sequences.
+- Learned built-in String methods and string arrays.
+- Implemented custom methods for string comparison and manipulation.
+- Practiced ASCII character codes and character frequency.
+- Implemented palindrome and anagram checking.
+- Practiced checked and unchecked exceptions.
+- Implemented input validation and exception handling.
+- Completed Level 1, Level 2 and Level 3 lab practices.
+- Successfully compiled 31 String programs using Maven.
+- Verified all 127 test cases successfully.
+
+Branch: feature/core-programming
