@@ -67,4 +67,18 @@ All 131 Java programs have been successfully compiled using Maven.
 - Verified all 66 test cases successfully.
 - Successfully compiled all 174 repository Java programs using Maven.
 
+### 29-12-2026 - Day 8 Modular Methods and Date-Time Practice
+
+- Practiced modular programming using user-defined methods.
+- Implemented parameter passing and return values.
+- Developed a random number guessing game.
+- Practiced prime numbers, Fibonacci sequence and recursive factorial.
+- Implemented GCD, LCM, palindrome checking and mathematical calculations.
+- Learned Java Date and Time API.
+- Practiced LocalDate, ZonedDateTime and ZoneId.
+- Implemented time zone conversion, date arithmetic, date formatting and date comparison.
+- Completed 9 modular methods programs and 4 date-time programs.
+- Successfully verified all 84 test cases.
+- Compiled all 187 repository Java programs using Maven.
+
 Branch: feature/core-programming
