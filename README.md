@@ -55,4 +55,16 @@ All 131 Java programs have been successfully compiled using Maven.
 - Successfully compiled 31 String programs using Maven.
 - Verified all 127 test cases successfully.
 
+
+### 29-12-2026 - Day 8 String Practice Problems
+
+- Practiced string handling and common String methods.
+- Implemented user-defined methods with parameter passing and return values.
+- Practiced string reversal, palindrome and anagram checking.
+- Implemented character frequency, duplicate removal and substring searching.
+- Practiced lexicographical comparison, case conversion and word replacement.
+- Completed all 12 Day 8 practice problems.
+- Verified all 66 test cases successfully.
+- Successfully compiled all 174 repository Java programs using Maven.
+
 Branch: feature/core-programming
